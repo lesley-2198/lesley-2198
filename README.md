@@ -20,7 +20,7 @@
       <img src="https://img.shields.io/badge/🌐_Portfolio-lesleyngcobo.netlify.app-64ffda?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0f0f23" alt="Portfolio Website" />
     </a>
     <a href="mailto:s225171406@mandela.ac.za">
-      <img src="https://img.shields.io/badge/📧_Email-s225171406@mandela.ac.za-64ffda?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0f23" alt="Email" />
+      <img src="https://img.shields.io/badge/📧_Email-lesleyngcobo45@gmail.com-64ffda?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0f23" alt="Email" />
     </a>
     <a href="https://www.linkedin.com/in/lesley-ngcobo-449b88240/" target="_blank">
       <img src="https://img.shields.io/badge/💼_LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0f23" alt="LinkedIn" />
@@ -217,7 +217,7 @@ graph TD
     </blockquote>
     <p style="font-size: 1.2em; margin: 20px 0;">
       🚀 <strong>Ready to collaborate?</strong> Let's turn insights into action with data-driven intelligence!<br>
-      📬 <strong>Get in touch:</strong> <a href="https://lesleyngcobo.netlify.app">Portfolio</a> • <a href="mailto:s225171406@mandela.ac.za">Email</a> • <a href="https://www.linkedin.com/in/lesley-ngcobo-449b88240/">LinkedIn</a>
+      📬 <strong>Get in touch:</strong> <a href="https://lesleyngcobo.netlify.app">Portfolio</a> • <a href="mailto:lesleyngcobo45@gmail.com">Email</a> • <a href="https://www.linkedin.com/in/lesley-ngcobo-449b88240/">LinkedIn</a>
     </p>
   </div>
   
