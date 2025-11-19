@@ -66,15 +66,16 @@
 
 <div align="center">
 
-| 🎯 **DataQuest Recommender** | 🛡️ **Fraud Detection System** | 🏠 **PropertyQuest Platform** | 📊 **Portfolio Website** |
+| 🎯 **DataQuest Recommender** | 🛡️ **Fraud Detection System** | 🏥 **Madiba HealthConnect** | 📊 **Portfolio Website** |
 |:---:|:---:|:---:|:---:|
-| <img src="https://cdn-icons-png.flaticon.com/512/1490/1490837.png" width="80"/> | <img src="https://cdn-icons-png.flaticon.com/512/2706/2706950.png" width="80"/> | <img src="https://cdn-icons-png.flaticon.com/512/2344/2344554.png" width="80"/> | <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="80"/> |
-| **Hybrid ML Recommender** | **Advanced Fraud Detection** | **Real Estate Search Platform** | **Client Portfolio Site** |
-| Collaborative filtering + content-based algorithms for personalized recommendations | Imbalanced classification with ensemble learning and real-time monitoring | Angular & ASP.NET platform with smart search algorithms | Modern responsive design with SEO optimization |
-| `R` `recommenderlab` `Machine Learning` | `R` `Power BI` `XGBoost` `SMOTE` | `Angular` `ASP.NET` `Web Development` | `HTML5` `CSS3` `JavaScript` |
-| [**View Project →**](https://github.com/lesley-2198/DataquestRcSys2025.git) | [**View Project →**](https://github.com/lesley-2198/CreditCardFraudDetection.git) | [**View Project →**](https://github.com/lesley-2198/PropertyQuest.git) | [**View Live →**](https://bongiwe.netlify.app) |
+| <img src="https://cdn-icons-png.flaticon.com/512/1490/1490837.png" width="80"/> | <img src="https://cdn-icons-png.flaticon.com/512/2706/2706950.png" width="80"/> | <img src="https://cdn-icons-png.flaticon.com/512/2966/2966481.png" width="80"/> | <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="80"/> |
+| **Hybrid ML Recommender** | **Advanced Fraud Detection** | **Healthcare Management Platform** | **Client Portfolio Site** |
+| Collaborative filtering + content-based algorithms for personalized recommendations | Imbalanced classification with ensemble learning and real-time monitoring | Full-stack digital health app for patient records, appointments, and clinician workflows | Modern responsive design with SEO optimization |
+| `R` `recommenderlab` `Machine Learning` | `R` `Power BI` `XGBoost` `SMOTE` | `ASP.NET Core 8` `Angular` `Node.js` | `HTML5` `CSS3` `JavaScript` |
+| [**View Project →**](https://github.com/lesley-2198/DataquestRcSys2025.git) | [**View Project →**](https://github.com/lesley-2198/CreditCardFraudDetection.git) | [**View Project →**](https://github.com/lesley-2198/Madiba-HealthConnect) • [**Live Demo →**](https://madiba-health-connect.vercel.app/) | [**View Live →**](https://bongiwe.netlify.app) |
 
 </div>
+
 
 ### 🔑 Project Impact Highlights  
 
