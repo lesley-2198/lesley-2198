@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Transforming+data+into+insights,+one+algorithm+at+a+time.;Data+Scientist+%7C+ML+Specialist+%7C+Problem+Solver;Building+intelligent+systems+that+solve+real-world+problems&center=true&width=900&height=50&color=64ffda&vCenter=true&pause=1200&size=24" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Transforming+data+into+insights,+one+algorithm+at+a+time.;Data+Scientist+%7C+Full-Stack+Web+Developer+%7C+Problem+Solver;Building+intelligent+systems+that+solve+real-world+problems&center=true&width=900&height=50&color=64ffda&vCenter=true&pause=1200&size=24" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -11,7 +11,7 @@
   </h1>
   
   <p>
-    <strong>🧠 Data Scientist • 🤖 ML Specialist • 📊 Insight Architect</strong><br>
+    <strong>🧠 Data Scientist • 🤖 Full-Stack Web Developer • 📊 Insight Architect</strong><br>
     <em>Transforming complex data into actionable intelligence</em>
   </p>
   
