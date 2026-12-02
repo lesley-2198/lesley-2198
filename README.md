@@ -1,108 +1,112 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=gradient&customColorList=0,2,30&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=87968A&section=header" width="100%"/>
+
+<br/><br/>
+
+<sub>SOFTWARE ENGINEERING · JOHANNESBURG, SOUTH AFRICA</sub>
+
+# LESLEY NGCOBO
+
+### Software Engineering Trainee
+
+*Engineering reliable systems. Understanding the problems behind them.*
+
+<br/>
+
+[Portfolio](https://lesleyngcobo.netlify.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/lesley-ngcobo-449b88240/) &nbsp;·&nbsp; [Email](mailto:lesleyngcobo45@gmail.com)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=B7B1A3&section=header" width="55%"/>
+
+<br/><br/>
 
 </div>
 
-<br/>
+## 01 / PROFILE
 
-<div align="center">
+I'm a Software Engineering Trainee with a Bachelor of Information Technology from Nelson Mandela University, focused on building reliable, maintainable software that solves real-world problems.
 
-```
-L E S L E Y   N G C O B O
-```
+My journey has taken me from academic projects and independent development into enterprise software engineering, where I've gained exposure to the complexities of building systems within established business environments.
 
-**SOFTWARE ENGINEER**
+I enjoy working across the stack, but my interests extend beyond implementation. I care about understanding business domains, designing sensible architectures, and translating complex requirements into dependable software.
 
-*Angular · ASP.NET Core · Full-Stack · SQL Server*
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-lesleyngcobo.netlify.app-0D0D0D?style=flat-square&labelColor=C8FF00&color=0D0D0D)](https://lesleyngcobo.netlify.app)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0D0D0D?style=flat-square&labelColor=0D0D0D&color=C8FF00)](https://www.linkedin.com/in/lesley-ngcobo-449b88240/)
-&nbsp;
-[![Email](https://img.shields.io/badge/EMAIL-lesleyngcobo45@gmail.com-0D0D0D?style=flat-square&labelColor=0D0D0D&color=C8FF00)](mailto:lesleyngcobo45@gmail.com)
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com/?lines=Building+things+that+work.;Clean+architecture.+Secure+APIs.;Full-stack+from+the+ground+up.&center=true&width=600&height=40&color=C8FF00&vCenter=true&pause=1400&size=18&background=0D0D0D00&font=DM+Sans" alt="Typing SVG" />
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=C8FF00&section=header" width="80%"/>
-</div>
-
-<br/>
-
-## &nbsp;&nbsp;01 &nbsp;— &nbsp;ABOUT
-
-&nbsp;&nbsp;I got into software engineering because I wanted to build things that actually mattered — not just demos, but systems people use. I studied at Nelson Mandela University, and then went full-send on software: freelancing, capstone projects, contract work. Now at the Academy of Accelerated Technology Education in Johannesburg, sharpening the craft.
-
-&nbsp;&nbsp;I like clean architecture, honest code, and shipping things that work.
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=272725&section=header" width="100%"/>
-</div>
-
-<br/>
-
-## &nbsp;&nbsp;02 &nbsp;— &nbsp;WORK
-
-<br/>
-
-<div align="center">
-
-| &nbsp; | ROLE | COMPANY | PERIOD |
-|:---:|:---|:---|:---:|
-| 🟢 | Bench Learner — Software Engineering Path | Academy of Accelerated Technology Education | Apr 2026 – Present |
-| ⬜ | Full-Stack Web Developer · *Contract* | Nani Innovations | Nov 2025 – Jan 2026 |
-| ⬜ | Full-Stack Developer · *Capstone* | Madiba HealthConnect | Sep – Oct 2025 |
-| ⬜ | Software Engineer · *Freelance* | Client Portfolio Website | Jul – Aug 2025 |
-| ⬜ | Wellness Student Assistant | Premier Student Accommodation | Mar – Nov 2024 |
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=272725&section=header" width="100%"/>
-</div>
-
-<br/>
-
-## &nbsp;&nbsp;03 &nbsp;— &nbsp;SELECTED PROJECTS
-
-<br/>
-
-<div align="center">
-
-### ◼ &nbsp;MADIBA HEALTHCONNECT &nbsp;·&nbsp; [`Live →`](https://madiba-health-connect.vercel.app) &nbsp;[`Source →`](https://github.com/lesley-2198/Madiba-HealthConnect)
-
-</div>
-
-> Full-stack healthcare platform — secure patient management and appointment scheduling. Angular frontend with reactive forms, route guards and HTTP interceptors. ASP.NET Core API with JWT auth and role-based access control. SQL Server via Entity Framework Core. Deployed to production and validated across devices.
-
-`Angular` `TypeScript` `ASP.NET Core` `SQL Server` `JWT` `RBAC` `EF Core`
+**Good engineering starts with understanding the problem — not choosing the technology.**
 
 ---
 
-<div align="center">
+## 02 / EXPERIENCE
 
-### ◼ &nbsp;CREDIT CARD FRAUD DETECTION &nbsp;·&nbsp; [`Source →`](https://github.com/lesley-2198/CreditCardFraudDetection)
+### Software Engineering Trainee
 
-</div>
+*Enterprise Software Development*  
+2026 – Present
 
-> End-to-end fraud detection on 284,807 real transactions (0.17% fraud rate). Tackled class imbalance with SMOTE, then benchmarked three models. XGBoost delivered the best results — AUC 0.982, F1 0.863, precision 0.944 — while SMOTE-enhanced logistic regression brought recall from 0.579 to 0.794. Findings surfaced through a Power BI monitoring dashboard.
+- Contributing to enterprise application development in a professional engineering environment.
+- Building full-stack solutions using C#, ASP.NET Core and Angular.
+- Applying domain-driven design principles to align software architecture with business concepts.
+- Working with APIs, data persistence, application architecture and integration patterns.
+- Collaborating with business analysts and stakeholders to translate requirements into technical solutions.
+- Developing a strong understanding of maintainability, security, reliability and software evolution.
+
+### Full-Stack Web Developer · Contract
+
+**Nani Innovations**  
+Nov 2025 – Jan 2026
+
+Contributed to full-stack web development, working across application functionality, frontend implementation and backend services.
+
+### Full-Stack Developer · Capstone
+
+**Madiba HealthConnect**  
+Sep – Oct 2025
+
+Designed and developed a full-stack healthcare platform focused on patient management and appointment scheduling.
+
+### Software Engineer · Freelance
+
+**Client Portfolio Website**  
+Jul – Aug 2025
+
+Developed and delivered a responsive portfolio website, applying frontend development and deployment practices.
+
+### Wellness Student Assistant
+
+**Premier Student Accommodation**  
+Mar – Nov 2024
+
+Supported student wellness initiatives and contributed to the broader student living environment.
+
+---
+
+## 03 / SELECTED WORK
+
+*A selection of projects exploring application development, data science and practical problem-solving.*
+
+### 01. Madiba HealthConnect
+
+[Live Application ↗](https://madiba-health-connect.vercel.app) · [Source Code ↗](https://github.com/lesley-2198/Madiba-HealthConnect)
+
+A full-stack healthcare platform designed to support patient management and appointment scheduling.
+
+Built an Angular frontend with reactive forms, route guards and HTTP interceptors, backed by an ASP.NET Core API implementing JWT authentication and role-based access control. SQL Server provides persistence through Entity Framework Core.
+
+`Angular` `TypeScript` `C#` `ASP.NET Core` `SQL Server` `JWT` `RBAC` `EF Core`
+
+---
+
+### 02. Credit Card Fraud Detection
+
+[Source Code ↗](https://github.com/lesley-2198/CreditCardFraudDetection)
+
+An end-to-end machine learning investigation into credit card fraud detection using 284,807 real transactions, with fraud representing just 0.17% of the dataset.
+
+Addressed class imbalance using SMOTE and benchmarked multiple classification models. XGBoost achieved the strongest overall performance, while the comparison highlighted the trade-offs between precision, recall and model selection.
 
 | Model | AUC | Precision | Recall | F1 |
-|---|---|---|---|---|
-| Logistic Regression (baseline) | — | 0.873 | 0.579 | 0.696 |
+|---|---:|---:|---:|---:|
+| Logistic Regression | — | 0.873 | 0.579 | 0.696 |
 | Logistic Regression + SMOTE | 0.977 | 0.794 | 0.794 | 0.794 |
 | **XGBoost** | **0.982** | **0.944** | **0.794** | **0.863** |
 
@@ -110,146 +114,127 @@ L E S L E Y   N G C O B O
 
 ---
 
-<div align="center">
+### 03. Dataquest Recommender System
 
-### ◼ &nbsp;DATAQUEST RECOMMENDER SYSTEM &nbsp;·&nbsp; [`Source →`](https://github.com/lesley-2198/DataquestRcSys2025)
+[Source Code ↗](https://github.com/lesley-2198/DataquestRcSys2025)
 
-</div>
+Developed for the Dataquest 2025 Recommender Systems Challenge.
 
-> Built for the Dataquest 2025 Recommender Systems Challenge. Progressed from popularity models through UBCF and IBCF to a final 4-signal weighted hybrid combining user behaviour, item relationships, regional patterns and seasonal trends. IBCF achieved the strongest raw numbers but the full hybrid was chosen for real-world deployment suitability — context over metric optimisation.
+Progressed from popularity-based recommendations through user-based and item-based collaborative filtering to a four-signal weighted hybrid model combining user behaviour, item relationships, regional patterns and seasonal trends.
+
+The final approach balanced predictive performance with practical deployment considerations.
 
 | Model | Precision@5 | Recall@5 |
-|---|---|---|
+|---|---:|---:|
 | Global Popularity | 0.0021 | 0.0060 |
 | UBCF | 0.0014 | 0.0071 |
 | **IBCF** | **0.0220** | **0.1090** |
-| Full Hybrid (4-signal) | 0.0195 | 0.0980 |
+| Full Hybrid | 0.0195 | 0.0980 |
 
 `R` `recommenderlab` `Collaborative Filtering` `Hybrid Modelling`
 
 ---
 
-<div align="center">
+### 04. SkillBridge
 
-### ◼ &nbsp;SKILLBRIDGE &nbsp;·&nbsp; [`Landing →`](https://sbridge.netlify.app/) &nbsp;[`App →`](https://skillsbridge-14eb8.web.app/)
+[Landing Page ↗](https://sbridge.netlify.app) · [Application ↗](https://skillsbridge-14eb8.web.app/)
 
-</div>
+Educational platform connecting students with learning opportunities, courses and bursary programmes.
 
-> Educational platform connecting students with courses and bursary opportunities. Built and deployed the course and bursary REST APIs, providing endpoints for course management and bursary applications.
+Contributed to backend development, implementing REST APIs for course management and bursary applications.
 
 `Python` `FastAPI` `REST APIs` `Backend Development`
 
 ---
 
+### 05. PropertyQuest
+
+[Source Code ↗](https://github.com/lesley-2198/PropertyQuest) · *In Development*
+
+A real estate web platform focused on responsive interfaces, clean component architecture and reactive programming.
+
+`Angular` `TypeScript` `RxJS` `SCSS`
+
+---
+
+## 04 / TECHNOLOGIES
+
+### Core Development
+
+![C#](https://img.shields.io/badge/C%23-252B29?style=flat-square&logo=csharp&logoColor=87968A)
+![.NET](https://img.shields.io/badge/ASP.NET_Core-252B29?style=flat-square&logo=dotnet&logoColor=87968A)
+![Angular](https://img.shields.io/badge/Angular-252B29?style=flat-square&logo=angular&logoColor=87968A)
+![TypeScript](https://img.shields.io/badge/TypeScript-252B29?style=flat-square&logo=typescript&logoColor=87968A)
+![SQL](https://img.shields.io/badge/SQL-252B29?style=flat-square&logo=databricks&logoColor=87968A)
+![EF Core](https://img.shields.io/badge/Entity_Framework_Core-252B29?style=flat-square&logo=dotnet&logoColor=87968A)
+
+### Application & Data
+
+![REST](https://img.shields.io/badge/REST_APIs-252B29?style=flat-square&logo=fastapi&logoColor=87968A)
+![JWT](https://img.shields.io/badge/JWT-252B29?style=flat-square&logo=jsonwebtokens&logoColor=87968A)
+![SQL Server](https://img.shields.io/badge/SQL_Server-252B29?style=flat-square&logo=microsoftsqlserver&logoColor=87968A)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252B29?style=flat-square&logo=postgresql&logoColor=87968A)
+![Cosmos DB](https://img.shields.io/badge/Cosmos_DB-252B29?style=flat-square&logo=microsoftazure&logoColor=87968A)
+![MySQL](https://img.shields.io/badge/MySQL-252B29?style=flat-square&logo=mysql&logoColor=87968A)
+
+### Additional Development
+
+![Python](https://img.shields.io/badge/Python-252B29?style=flat-square&logo=python&logoColor=87968A)
+![FastAPI](https://img.shields.io/badge/FastAPI-252B29?style=flat-square&logo=fastapi&logoColor=87968A)
+![JavaScript](https://img.shields.io/badge/JavaScript-252B29?style=flat-square&logo=javascript&logoColor=87968A)
+![RxJS](https://img.shields.io/badge/RxJS-252B29?style=flat-square&logo=reactivex&logoColor=87968A)
+![R](https://img.shields.io/badge/R-252B29?style=flat-square&logo=r&logoColor=87968A)
+![SCSS](https://img.shields.io/badge/SCSS-252B29?style=flat-square&logo=sass&logoColor=87968A)
+
+### Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-252B29?style=flat-square&logo=git&logoColor=87968A)
+![Docker](https://img.shields.io/badge/Docker-252B29?style=flat-square&logo=docker&logoColor=87968A)
+![Azure](https://img.shields.io/badge/Azure-252B29?style=flat-square&logo=microsoftazure&logoColor=87968A)
+![Power BI](https://img.shields.io/badge/Power_BI-252B29?style=flat-square&logo=powerbi&logoColor=87968A)
+![Netlify](https://img.shields.io/badge/Netlify-252B29?style=flat-square&logo=netlify&logoColor=87968A)
+![Vercel](https://img.shields.io/badge/Vercel-252B29?style=flat-square&logo=vercel&logoColor=87968A)
+
+---
+
+## 05 / EDUCATION & CERTIFICATIONS
+
+**Bachelor of Information Technology**  
+Nelson Mandela University · 2022 – 2025
+
+*Software Development & Data Analytics*
+
+**Software Engineering Path**  
+Academy of Accelerated Technology Education · 2026 – Present
+
+**Microsoft Certified: Azure Fundamentals (AZ-900)**  
+Microsoft · 2026
+
+---
+
+## 06 / ACTIVITY
+
 <div align="center">
 
-### ◼ &nbsp;PROPERTYQUEST &nbsp;·&nbsp; [`Source →`](https://github.com/lesley-2198/PropertyQuest) &nbsp;· &nbsp;*In Development*
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=lesley-2198&custom_title=Contribution+Activity&bg_color=F3F1EA&color=252B29&line=87968A&point=252B29&area=true&hide_border=true&radius=4" width="100%" alt="Contribution Activity"/>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" width="90%" alt="Contribution Activity Snake"/>
 
 </div>
 
-> Real estate web platform — responsive Angular UI focused on clean component architecture and reactive programming patterns.
-
-`Angular` `TypeScript` `RxJS` `SCSS` `Responsive Design`
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=272725&section=header" width="100%"/>
-</div>
-
-<br/>
-
-## &nbsp;&nbsp;04 &nbsp;— &nbsp;STACK
-
-<br/>
+---
 
 <div align="center">
 
-**FRONTEND**
+*Building with purpose. Engineering with intent.*
 
-![Angular](https://img.shields.io/badge/Angular-0D0D0D?style=flat-square&logo=angular&logoColor=C8FF00)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D0D0D?style=flat-square&logo=typescript&logoColor=C8FF00)
-![RxJS](https://img.shields.io/badge/RxJS-0D0D0D?style=flat-square&logo=reactivex&logoColor=C8FF00)
-![SCSS](https://img.shields.io/badge/SCSS-0D0D0D?style=flat-square&logo=sass&logoColor=C8FF00)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=C8FF00)
-![HTML5](https://img.shields.io/badge/HTML5-0D0D0D?style=flat-square&logo=html5&logoColor=C8FF00)
-
-**BACKEND**
-
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-0D0D0D?style=flat-square&logo=dotnet&logoColor=C8FF00)
-![Python](https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=C8FF00)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D0D0D?style=flat-square&logo=fastapi&logoColor=C8FF00)
-![JWT](https://img.shields.io/badge/JWT_Auth-0D0D0D?style=flat-square&logo=jsonwebtokens&logoColor=C8FF00)
-
-**DATA**
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-0D0D0D?style=flat-square&logo=microsoftsqlserver&logoColor=C8FF00)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D0D0D?style=flat-square&logo=postgresql&logoColor=C8FF00)
-![MySQL](https://img.shields.io/badge/MySQL-0D0D0D?style=flat-square&logo=mysql&logoColor=C8FF00)
-![R](https://img.shields.io/badge/R-0D0D0D?style=flat-square&logo=r&logoColor=C8FF00)
-
-**TOOLING**
-
-![Git](https://img.shields.io/badge/Git-0D0D0D?style=flat-square&logo=git&logoColor=C8FF00)
-![Docker](https://img.shields.io/badge/Docker-0D0D0D?style=flat-square&logo=docker&logoColor=C8FF00)
-![Azure](https://img.shields.io/badge/Azure-0D0D0D?style=flat-square&logo=microsoftazure&logoColor=C8FF00)
-![Netlify](https://img.shields.io/badge/Netlify-0D0D0D?style=flat-square&logo=netlify&logoColor=C8FF00)
-![Vercel](https://img.shields.io/badge/Vercel-0D0D0D?style=flat-square&logo=vercel&logoColor=C8FF00)
-
-</div>
+**Johannesburg, South Africa**  
+2026
 
 <br/>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=272725&section=header" width="100%"/>
-</div>
-
-<br/>
-
-## &nbsp;&nbsp;05 &nbsp;— &nbsp;EDUCATION
-
-<br/>
-
-<div align="center">
-
-**Bachelor of Information Technology** &nbsp;·&nbsp; Nelson Mandela University &nbsp;·&nbsp; 2022 – 2025
-
-*Software Development & Data Analytics · Capstone: Madiba HealthConnect*
-
-&nbsp;
-
-**Software Engineering Path** &nbsp;·&nbsp; Academy of Accelerated Technology Education &nbsp;·&nbsp; 2026 – Present
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=272725&section=header" width="100%"/>
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lesley-2198&custom_title=Contribution+Activity&bg_color=0D0D0D&color=C8FF00&line=C8FF00&point=FFFFFF&area=true&hide_border=true&radius=0" width="90%" alt="Contribution Graph" />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="90%" alt="Contribution snake"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=gradient&customColorList=0,2,30&section=footer" width="100%"/>
-</div>
-
-<br/>
-
-<div align="center">
-
-*Johannesburg · South Africa · 2026*
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=87968A&section=footer" width="100%"/>
 
 </div>
